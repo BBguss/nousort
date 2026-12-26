@@ -1,0 +1,178 @@
+paused_until = 9223372036854775807
+
+[settings]
+remove = "recycle_bin"
+stable_secs = 42
+skip_open = true
+skip_projects = true
+skip_exts = [
+    "crdownload",
+    "part",
+    "tmp",
+    "download",
+    "lnk",
+    "ini",
+    "blend1",
+]
+check_dest_dupes = true
+dup_action = "remove"
+scan_schedule = "weekly"
+notify = "summary"
+autostart = false
+language = "auto"
+project_markers = [
+    ".git",
+    "package.json",
+    "Cargo.toml",
+    "pubspec.yaml",
+    "go.mod",
+    "pyproject.toml",
+    "requirements.txt",
+    "*.sln",
+    "*.csproj",
+    "pom.xml",
+    "build.gradle",
+    "composer.json",
+    ".vscode",
+    ".idea",
+]
+scan_exclusions = [
+    "Windows",
+    "Program Files*",
+    "ProgramData",
+    "$Recycle.Bin",
+    "System Volume Information",
+    "AppData",
+    "node_modules",
+    ".git",
+]
+journal_days = 90
+
+[[folders]]
+path = "{Downloads}"
+mode = "automatic"
+subfolders = false
+added_at = 1760000000
+
+[[folders]]
+path = "{Desktop}"
+mode = "manual"
+subfolders = false
+added_at = 1760000000
+
+[[rules]]
+id = 1
+enabled = true
+category = "images"
+exts = []
+name_glob = "screenshot*|screen shot*"
+size = "any"
+dest = '{Pictures}\Screenshots\{yyyy-MM}'
+conflict = "number"
+
+[[rules]]
+id = 2
+enabled = true
+category = "images"
+exts = []
+size = "any"
+dest = "{Pictures}"
+conflict = "number"
+
+[[rules]]
+id = 3
+enabled = true
+category = "videos"
+exts = []
+size = "any"
+dest = "{Videos}"
+conflict = "number"
+
+[[rules]]
+id = 4
+enabled = true
+category = "audio"
+exts = []
+size = "any"
+dest = "{Music}"
+conflict = "number"
+
+[[rules]]
+id = 5
+enabled = true
+category = "pdf"
+exts = []
+size = "any"
+dest = '{Documents}\PDF'
+conflict = "number"
+
+[[rules]]
+id = 6
+enabled = true
+category = "office"
+exts = []
+size = "any"
+dest = '{Documents}\Office'
+conflict = "number"
+
+[[rules]]
+id = 7
+enabled = true
+category = "text"
+exts = []
+size = "any"
+dest = '{Documents}\Text'
+conflict = "number"
+
+[[rules]]
+id = 8
+enabled = true
+category = "keys"
+exts = []
+size = "any"
+dest = '{Documents}\Keys'
+conflict = "number"
+
+[[rules]]
+id = 9
+enabled = true
+category = "installers"
+exts = []
+size = "any"
+dest = '{Downloads}\Installers'
+conflict = "number"
+
+[[rules]]
+id = 10
+enabled = true
+category = "archives"
+exts = []
+size = "any"
+dest = '{Downloads}\Archives'
+conflict = "number"
+
+[[rules]]
+id = 11
+enabled = true
+exts = []
+size = "any"
+conflict = "number"
+
+[[rules]]
+id = 111
+enabled = false
+exts = ["RAW"]
+name_glob = "*faktur*|scan_??"
+dest = 'D:\Foto\{yyyy-MM}'
+conflict = "skip"
+
+[rules.size]
+greater_than = 5000000
+
+[[rules]]
+id = 112
+enabled = true
+exts = ["xyz"]
+size = "any"
+dest = 'D:\{Year}\x'
+conflict = "number"

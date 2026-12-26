@@ -1,0 +1,18 @@
+[package]
+name = "nousort-core"
+description = "Platform-independent logic for the nousort automatic file organizer"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+toml = "1.1"
+thiserror = "2"
+blake3 = "1"
+serde_json = "1"
+regex-lite = "0.1"
+
+[dev-dependencies]
+tempfile = "3"
